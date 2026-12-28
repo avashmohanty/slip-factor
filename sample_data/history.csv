@@ -1,0 +1,205 @@
+id,team,name,committed_on,committed_date,actual_date
+WI-001,Payments API,Audit fix 1,2026-10-25,2026-11-11,2026-11-14
+WI-002,Payments API,Migration step 2,2026-08-18,2026-10-13,2026-10-26
+WI-003,Payments API,Screen 3,2026-02-24,2026-03-06,2026-03-07
+WI-004,Payments API,Migration step 4,2026-06-14,2026-06-24,2026-06-28
+WI-005,Payments API,Audit fix 5,2026-10-17,2026-11-21,2026-11-20
+WI-006,Payments API,Feature 6,2026-10-27,2026-11-24,2026-11-25
+WI-007,Payments API,Data feed 7,2026-08-29,2026-09-09,2026-09-12
+WI-008,Payments API,Report 8,2026-09-17,2026-10-02,2026-10-03
+WI-009,Payments API,Data feed 9,2026-09-13,2026-10-20,2026-10-24
+WI-010,Payments API,Audit fix 10,2026-09-07,2026-10-20,2026-10-20
+WI-011,Payments API,API change 11,2026-03-12,2026-04-24,2026-05-06
+WI-012,Payments API,Screen 12,2026-08-12,2026-10-06,2026-10-12
+WI-013,Payments API,Screen 13,2026-03-08,2026-03-27,2026-03-29
+WI-014,Payments API,Feature 14,2026-10-11,2026-12-03,2026-12-03
+WI-015,Payments API,Data feed 15,2026-09-07,2026-10-22,2026-10-28
+WI-016,Payments API,Screen 16,2026-09-10,2026-10-17,2026-10-19
+WI-017,Payments API,Audit fix 17,2026-08-15,2026-09-26,2026-10-06
+WI-018,Payments API,Interface 18,2026-08-24,2026-10-15,2026-10-28
+WI-019,Payments API,Feature 19,2026-02-06,2026-03-15,2026-03-25
+WI-020,Payments API,Interface 20,2026-08-03,2026-09-13,2026-09-16
+WI-021,Payments API,Batch job 21,2026-02-16,2026-03-26,2026-03-29
+WI-022,Payments API,Audit fix 22,2026-01-27,2026-03-28,2026-03-30
+WI-023,Payments API,API change 23,2026-03-25,2026-04-21,2026-04-27
+WI-024,Payments API,Interface 24,2026-09-13,2026-10-13,2026-10-19
+WI-025,Payments API,Feature 25,2026-09-20,2026-11-03,2026-11-01
+WI-026,Payments API,Batch job 26,2026-03-15,2026-03-30,2026-03-31
+WI-027,Payments API,Audit fix 27,2026-03-22,2026-04-20,2026-04-23
+WI-028,Payments API,Config release 28,2026-07-01,2026-07-23,2026-07-25
+WI-029,Payments API,Config release 29,2026-08-23,2026-10-21,2026-10-26
+WI-030,Payments API,Interface 30,2026-04-02,2026-04-19,2026-04-21
+WI-031,Payments API,Batch job 31,2026-12-01,2027-01-17,
+WI-032,Payments API,Migration step 32,2026-11-04,2026-11-28,
+WI-033,Payments API,Migration step 33,2026-12-20,2027-02-09,
+WI-034,Payments API,Interface 34,2026-11-10,2026-12-20,
+WI-035,Mobile App,Audit fix 1,2026-08-10,2026-10-01,2026-11-02
+WI-036,Mobile App,Config release 2,2026-04-10,2026-05-16,2026-06-07
+WI-037,Mobile App,Feature 3,2026-08-05,2026-08-26,2026-08-30
+WI-038,Mobile App,Report 4,2026-08-20,2026-09-28,2026-10-02
+WI-039,Mobile App,Migration step 5,2026-02-22,2026-04-06,2026-05-24
+WI-040,Mobile App,Interface 6,2026-10-11,2026-11-04,2026-11-12
+WI-041,Mobile App,Batch job 7,2026-10-19,2026-10-30,2026-11-02
+WI-042,Mobile App,Audit fix 8,2026-05-28,2026-07-27,2026-08-18
+WI-043,Mobile App,Batch job 9,2026-06-04,2026-08-01,2026-08-23
+WI-044,Mobile App,Report 10,2026-05-20,2026-06-16,2026-06-28
+WI-045,Mobile App,Interface 11,2026-07-06,2026-08-12,2026-08-11
+WI-046,Mobile App,Batch job 12,2026-05-26,2026-07-16,2026-08-09
+WI-047,Mobile App,Feature 13,2026-05-18,2026-06-01,2026-06-04
+WI-048,Mobile App,API change 14,2026-01-12,2026-01-26,2026-02-03
+WI-049,Mobile App,Audit fix 15,2026-02-22,2026-03-10,2026-03-13
+WI-050,Mobile App,Data feed 16,2026-01-24,2026-03-11,2026-03-21
+WI-051,Mobile App,Report 17,2026-08-11,2026-09-10,2026-09-24
+WI-052,Mobile App,Data feed 18,2026-05-13,2026-07-05,2026-07-18
+WI-053,Mobile App,API change 19,2026-08-16,2026-09-13,2026-10-02
+WI-054,Mobile App,Feature 20,2026-03-08,2026-04-05,2026-04-18
+WI-055,Mobile App,Audit fix 21,2026-01-15,2026-03-15,2026-03-31
+WI-056,Mobile App,API change 22,2026-06-08,2026-07-09,2026-07-21
+WI-057,Mobile App,Data feed 23,2026-07-20,2026-08-26,2026-09-10
+WI-058,Mobile App,Interface 24,2026-03-10,2026-04-04,2026-04-22
+WI-059,Mobile App,Interface 25,2026-05-15,2026-06-28,2026-07-15
+WI-060,Mobile App,Data feed 26,2026-09-07,2026-10-01,2026-10-03
+WI-061,Mobile App,Audit fix 27,2026-04-06,2026-05-02,2026-05-13
+WI-062,Mobile App,Config release 28,2026-09-28,2026-10-10,2026-10-14
+WI-063,Mobile App,Audit fix 29,2026-04-28,2026-05-11,2026-05-21
+WI-064,Mobile App,Config release 30,2026-05-26,2026-06-14,2026-06-26
+WI-065,Mobile App,Screen 31,2026-12-07,2026-12-29,
+WI-066,Mobile App,Data feed 32,2026-12-12,2027-02-10,
+WI-067,Mobile App,Data feed 33,2026-12-05,2026-12-24,
+WI-068,Mobile App,Report 34,2026-11-10,2027-01-09,
+WI-069,Data Platform,Feature 1,2026-10-30,2026-11-10,2026-11-17
+WI-070,Data Platform,Audit fix 2,2026-10-07,2026-11-22,2026-12-01
+WI-071,Data Platform,API change 3,2026-06-12,2026-08-02,2026-08-24
+WI-072,Data Platform,Feature 4,2026-03-29,2026-05-25,2026-07-10
+WI-073,Data Platform,Migration step 5,2026-07-22,2026-08-19,2026-09-04
+WI-074,Data Platform,Config release 6,2026-08-09,2026-10-05,2026-12-05
+WI-075,Data Platform,Interface 7,2026-03-20,2026-05-18,2026-06-20
+WI-076,Data Platform,Config release 8,2026-01-06,2026-01-17,2026-01-28
+WI-077,Data Platform,Batch job 9,2026-03-24,2026-04-07,2026-04-13
+WI-078,Data Platform,Screen 10,2026-06-21,2026-08-09,2026-08-29
+WI-079,Data Platform,Config release 11,2026-03-06,2026-03-22,2026-03-28
+WI-080,Data Platform,Batch job 12,2026-08-26,2026-10-05,2026-10-29
+WI-081,Data Platform,Feature 13,2026-06-13,2026-07-15,2026-07-20
+WI-082,Data Platform,Audit fix 14,2026-08-14,2026-10-11,2026-11-18
+WI-083,Data Platform,Config release 15,2026-07-30,2026-09-13,2026-11-26
+WI-084,Data Platform,Config release 16,2026-07-02,2026-07-23,2026-07-29
+WI-085,Data Platform,Interface 17,2026-04-23,2026-05-29,2026-07-06
+WI-086,Data Platform,Data feed 18,2026-03-11,2026-04-18,2026-05-25
+WI-087,Data Platform,Screen 19,2026-05-21,2026-06-17,2026-06-29
+WI-088,Data Platform,Config release 20,2026-05-04,2026-05-30,2026-06-02
+WI-089,Data Platform,Batch job 21,2026-06-04,2026-06-23,2026-07-04
+WI-090,Data Platform,Config release 22,2026-10-13,2026-11-21,2026-12-17
+WI-091,Data Platform,Audit fix 23,2026-09-15,2026-11-07,2026-12-03
+WI-092,Data Platform,API change 24,2026-06-23,2026-08-05,2026-08-19
+WI-093,Data Platform,Batch job 25,2026-06-25,2026-07-30,2026-08-20
+WI-094,Data Platform,Screen 26,2026-09-05,2026-10-26,2026-12-13
+WI-095,Data Platform,Config release 27,2026-05-22,2026-06-22,2026-07-16
+WI-096,Data Platform,Feature 28,2026-09-25,2026-10-06,2026-10-22
+WI-097,Data Platform,Audit fix 29,2026-04-11,2026-05-30,2026-06-30
+WI-098,Data Platform,Migration step 30,2026-08-30,2026-10-28,2026-11-23
+WI-099,Data Platform,Data feed 31,2026-12-08,2027-01-25,
+WI-100,Data Platform,API change 32,2026-11-08,2027-01-02,
+WI-101,Data Platform,Config release 33,2026-12-02,2026-12-29,
+WI-102,Data Platform,Config release 34,2026-12-03,2027-01-03,
+WI-103,Vendor Integration,Screen 1,2026-01-16,2026-02-11,2026-02-17
+WI-104,Vendor Integration,Config release 2,2026-04-16,2026-05-19,2026-05-25
+WI-105,Vendor Integration,Migration step 3,2026-06-09,2026-07-06,2026-07-29
+WI-106,Vendor Integration,Audit fix 4,2026-02-07,2026-03-26,2026-04-09
+WI-107,Vendor Integration,Audit fix 5,2026-02-20,2026-04-14,2026-06-05
+WI-108,Vendor Integration,Config release 6,2026-06-27,2026-08-09,2026-09-19
+WI-109,Vendor Integration,Feature 7,2026-04-04,2026-04-25,2026-04-29
+WI-110,Vendor Integration,Batch job 8,2026-02-28,2026-04-12,2026-05-18
+WI-111,Vendor Integration,Audit fix 9,2026-03-10,2026-04-02,2026-04-13
+WI-112,Vendor Integration,Interface 10,2026-09-12,2026-10-05,2026-10-31
+WI-113,Vendor Integration,Data feed 11,2026-07-10,2026-08-24,2026-11-25
+WI-114,Vendor Integration,Batch job 12,2026-03-23,2026-05-06,2026-06-19
+WI-115,Vendor Integration,Interface 13,2026-03-19,2026-05-03,2026-06-17
+WI-116,Vendor Integration,Feature 14,2026-01-22,2026-03-15,2026-05-12
+WI-117,Vendor Integration,Feature 15,2026-03-17,2026-05-16,2026-05-23
+WI-118,Vendor Integration,Interface 16,2026-04-01,2026-05-15,2026-06-27
+WI-119,Vendor Integration,Audit fix 17,2026-09-12,2026-11-05,2026-11-15
+WI-120,Vendor Integration,Report 18,2026-10-09,2026-10-20,2026-10-26
+WI-121,Vendor Integration,Interface 19,2026-06-20,2026-07-29,2026-09-08
+WI-122,Vendor Integration,Report 20,2026-02-03,2026-03-30,2026-05-14
+WI-123,Vendor Integration,Config release 21,2026-05-16,2026-06-17,2026-07-20
+WI-124,Vendor Integration,Data feed 22,2026-02-20,2026-04-19,2026-04-30
+WI-125,Vendor Integration,Migration step 23,2026-04-02,2026-05-24,2026-06-20
+WI-126,Vendor Integration,Interface 24,2026-07-14,2026-08-07,2026-09-02
+WI-127,Vendor Integration,Screen 25,2026-08-09,2026-09-22,2026-12-01
+WI-128,Vendor Integration,Report 26,2026-09-08,2026-10-11,2026-11-13
+WI-129,Vendor Integration,Config release 27,2026-02-14,2026-03-09,2026-04-01
+WI-130,Vendor Integration,Interface 28,2026-03-04,2026-04-28,2026-07-09
+WI-131,Vendor Integration,API change 29,2026-08-12,2026-09-04,2026-09-26
+WI-132,Vendor Integration,Screen 30,2026-01-09,2026-02-23,2026-03-20
+WI-133,Vendor Integration,Interface 31,2026-12-03,2027-01-15,
+WI-134,Vendor Integration,Data feed 32,2026-12-01,2026-12-17,
+WI-135,Vendor Integration,Feature 33,2026-12-20,2027-02-06,
+WI-136,Vendor Integration,Audit fix 34,2026-12-22,2027-02-13,
+WI-137,Warehouse Systems,Report 1,2026-01-26,2026-03-10,2026-03-18
+WI-138,Warehouse Systems,Batch job 2,2026-07-21,2026-09-02,2026-09-28
+WI-139,Warehouse Systems,Config release 3,2026-03-24,2026-05-02,2026-05-15
+WI-140,Warehouse Systems,Audit fix 4,2026-04-01,2026-04-19,2026-04-19
+WI-141,Warehouse Systems,Interface 5,2026-06-25,2026-07-21,2026-07-28
+WI-142,Warehouse Systems,Migration step 6,2026-09-01,2026-09-30,2026-10-13
+WI-143,Warehouse Systems,Batch job 7,2026-05-12,2026-06-16,2026-06-23
+WI-144,Warehouse Systems,Batch job 8,2026-09-05,2026-09-26,2026-09-30
+WI-145,Warehouse Systems,Data feed 9,2026-04-26,2026-05-30,2026-06-07
+WI-146,Warehouse Systems,Feature 10,2026-03-17,2026-05-12,2026-05-12
+WI-147,Warehouse Systems,Batch job 11,2026-08-14,2026-09-08,2026-09-19
+WI-148,Warehouse Systems,Audit fix 12,2026-03-31,2026-04-11,2026-04-10
+WI-149,Warehouse Systems,Report 13,2026-11-01,2026-11-18,2026-11-24
+WI-150,Warehouse Systems,Report 14,2026-03-02,2026-04-16,2026-04-20
+WI-151,Warehouse Systems,Audit fix 15,2026-04-01,2026-05-07,2026-05-11
+WI-152,Warehouse Systems,Audit fix 16,2026-08-22,2026-09-18,2026-10-01
+WI-153,Warehouse Systems,Migration step 17,2026-01-22,2026-03-15,2026-04-10
+WI-154,Warehouse Systems,Report 18,2026-06-03,2026-07-24,2026-08-11
+WI-155,Warehouse Systems,Feature 19,2026-01-08,2026-01-28,2026-02-03
+WI-156,Warehouse Systems,Report 20,2026-05-17,2026-07-05,2026-07-22
+WI-157,Warehouse Systems,Batch job 21,2026-09-26,2026-11-19,2026-12-07
+WI-158,Warehouse Systems,Config release 22,2026-10-09,2026-11-22,2026-11-16
+WI-159,Warehouse Systems,API change 23,2026-05-09,2026-06-02,2026-06-09
+WI-160,Warehouse Systems,Batch job 24,2026-08-18,2026-08-28,2026-08-30
+WI-161,Warehouse Systems,Audit fix 25,2026-04-17,2026-05-08,2026-05-11
+WI-162,Warehouse Systems,Screen 26,2026-04-01,2026-05-29,2026-06-08
+WI-163,Warehouse Systems,Screen 27,2026-05-09,2026-05-24,2026-05-28
+WI-164,Warehouse Systems,API change 28,2026-03-17,2026-05-10,2026-05-12
+WI-165,Warehouse Systems,Audit fix 29,2026-06-27,2026-07-31,2026-08-13
+WI-166,Warehouse Systems,Interface 30,2026-10-22,2026-11-23,2026-12-14
+WI-167,Warehouse Systems,Screen 31,2026-11-17,2026-12-16,
+WI-168,Warehouse Systems,Report 32,2026-11-09,2027-01-06,
+WI-169,Warehouse Systems,Batch job 33,2026-11-30,2026-12-18,
+WI-170,Warehouse Systems,Screen 34,2026-11-19,2026-12-06,
+WI-171,Compliance Reporting,Feature 1,2026-06-06,2026-08-04,2026-08-05
+WI-172,Compliance Reporting,Config release 2,2026-06-05,2026-07-13,2026-08-08
+WI-173,Compliance Reporting,Migration step 3,2026-04-19,2026-05-09,2026-05-10
+WI-174,Compliance Reporting,Migration step 4,2026-02-25,2026-04-20,2026-05-23
+WI-175,Compliance Reporting,Data feed 5,2026-10-06,2026-11-09,2026-11-15
+WI-176,Compliance Reporting,Audit fix 6,2026-10-09,2026-11-01,2026-11-14
+WI-177,Compliance Reporting,Migration step 7,2026-08-24,2026-09-27,2026-10-18
+WI-178,Compliance Reporting,Feature 8,2026-04-15,2026-05-06,2026-05-16
+WI-179,Compliance Reporting,Screen 9,2026-03-10,2026-03-30,2026-04-22
+WI-180,Compliance Reporting,API change 10,2026-06-11,2026-07-15,2026-08-08
+WI-181,Compliance Reporting,Migration step 11,2026-08-04,2026-09-21,2026-10-13
+WI-182,Compliance Reporting,Batch job 12,2026-05-31,2026-07-24,2026-08-26
+WI-183,Compliance Reporting,Data feed 13,2026-01-11,2026-02-22,2026-03-26
+WI-184,Compliance Reporting,Migration step 14,2026-07-10,2026-08-22,2026-09-06
+WI-185,Compliance Reporting,Report 15,2026-01-19,2026-03-05,2026-03-29
+WI-186,Compliance Reporting,Screen 16,2026-07-25,2026-08-19,2026-08-23
+WI-187,Compliance Reporting,Audit fix 17,2026-01-20,2026-02-09,2026-02-17
+WI-188,Compliance Reporting,Audit fix 18,2026-07-01,2026-07-16,2026-07-21
+WI-189,Compliance Reporting,API change 19,2026-06-13,2026-08-02,2026-08-11
+WI-190,Compliance Reporting,Report 20,2026-08-04,2026-08-20,2026-08-30
+WI-191,Compliance Reporting,Batch job 21,2026-06-28,2026-08-18,2026-10-08
+WI-192,Compliance Reporting,Screen 22,2026-03-22,2026-04-12,2026-04-16
+WI-193,Compliance Reporting,Interface 23,2026-08-09,2026-09-17,2026-10-28
+WI-194,Compliance Reporting,Screen 24,2026-02-06,2026-02-21,2026-02-22
+WI-195,Compliance Reporting,API change 25,2026-02-24,2026-04-06,2026-04-08
+WI-196,Compliance Reporting,Audit fix 26,2026-05-15,2026-06-20,2026-06-21
+WI-197,Compliance Reporting,API change 27,2026-04-01,2026-05-14,2026-05-27
+WI-198,Compliance Reporting,Data feed 28,2026-05-17,2026-06-05,2026-06-19
+WI-199,Compliance Reporting,Data feed 29,2026-02-12,2026-04-13,2026-04-25
+WI-200,Compliance Reporting,Migration step 30,2026-06-13,2026-08-02,2026-08-14
+WI-201,Compliance Reporting,API change 31,2026-11-18,2027-01-14,
+WI-202,Compliance Reporting,Feature 32,2026-11-28,2027-01-12,
+WI-203,Compliance Reporting,Config release 33,2026-11-12,2026-12-05,
+WI-204,Compliance Reporting,Migration step 34,2026-12-10,2027-01-22,
